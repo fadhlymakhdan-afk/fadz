@@ -1,0 +1,42 @@
+# Website Portofolio Pribadi
+
+Website portofolio sederhana yang dibuat menggunakan **HTML** dan **CSS**. Website ini digunakan untuk memperkenalkan diri, menampilkan informasi, serta menunjukkan hasil karya atau proyek yang pernah dibuat.
+
+## Fitur
+- **Beranda** — halaman pembuka portofolio.
+- **Tentang Saya** — berisi perkenalan singkat.
+- **Keahlian** — menampilkan kemampuan yang dimiliki.
+- **Proyek** — menampilkan karya yang pernah dibuat.
+- **Kontak** — informasi untuk menghubungi pemilik portofolio.
+
+## Teknologi yang Digunakan
+- HTML5
+- CSS3
+
+## Struktur Folder
+```text
+portofolio/
+├── index.html
+├── style.css
+└── README.md
+```
+
+## Cara Menjalankan
+1. Buka folder proyek menggunakan Visual Studio Code.
+2. Pastikan file HTML dan CSS berada di lokasi yang sesuai.
+3. Buka file `index.html` menggunakan browser.
+4. Website portofolio siap digunakan.
+
+## Cara Mengubah Isi
+1. Buka `index.html` untuk mengubah teks dan gambar.
+2. Buka `style.css` untuk mengubah desain dan tampilan.
+3. Ganti informasi contoh dengan data pribadi.
+
+## Pengembang
+- **Nama:** [fadhly muhamad akhdan]
+- **Kelas:** [pplg x-3]
+- **Jurusan:** Pengembangan Perangkat Lunak dan Gim (PPLG)
+
+---
+
+Dibuat sebagai proyek pembelajaran pengembangan web menggunakan HTML dan CSS.
